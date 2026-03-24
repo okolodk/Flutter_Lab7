@@ -20,9 +20,9 @@ class _LoginScreenState extends State<LoginScreen> {
         SnackBar(
           content: Text(
             'Пожалуйста, введите имя и фамилию',
-          ), // Text
+          ), 
           backgroundColor: Colors.red,
-        ), // SnackBar
+        ),
       );
       return;
     }
