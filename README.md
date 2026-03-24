@@ -1,17 +1,57 @@
-# student_cabinet
+# Лабораторная работа №7. Навигация и многоэкранное приложение (Личный кабинет)
 
-A new Flutter project.
+## Информация о студенте
 
-## Getting Started
+**ФИО:** Алексеев Григорий  
+**Группа:** ИСП-232  
+**Дата сдачи:** 24.03.26
 
-This project is a starting point for a Flutter application.
+## Цель работы
 
-A few resources to get you started if this is your first Flutter project:
+Научиться строить многоэкранные приложения с навигацией через Navigator, передавать данные между экранами и создавать нижнюю панель вкладок через BottomNavigationBar на примере личного кабинета студента.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Что изучили
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. **Работа с TextEditingController** — освоили создание и управление текстовыми полями ввода, правильное освобождение ресурсов через метод `dispose()` для предотвращения утечек памяти.
+
+2. **Навигация между экранами** — научились использовать `Navigator.of(context)` для перехода между экранами, передавать данные через конструктор виджета с помощью `pushReplacement()`.
+
+3. **BottomNavigationBar** — реализовали нижнюю панель навигации с тремя вкладками (Профиль, Дисциплины, Успеваемость), научились переключаться между ними с помощью `setState()`.
+
+4. **Организация проекта** — освоили правильную структуру Flutter-проекта с разделением на папки `screens/` (полные экраны), `widgets/` (переиспользуемые компоненты), `models/` (модели данных) и `data/` (статические данные).
+
+5. **Работа с данными** — создали модель данных `Subject`, научились использовать `map()` для преобразования списка данных в виджеты, применять `fold()` для вычисления агрегированных значений.
+
+## Скриншоты приложения
+
+### Экран входа
+![Экран входа](img/step3_Alekseev.png)
+
+### Вкладка "Профиль"
+![Профиль](img/step4_Alekseev.png)
+
+### Вкладка "Дисциплины"
+![Дисциплины](img/step5_Alekseev.png)
+
+### Вкладка "Успеваемость"
+![Успеваемость](img/step6_Alekseev.png)
+
+### ДЗ
+![ДЗ](img/step7_Alekseev.png)
+
+## Инструкция по запуску
+
+### Требования
+- Flutter SDK (версия 3.0 или выше)
+- Dart SDK
+- VS Code или Android Studio
+- Эмулятор/симулятор или подключенное устройство
+
+### Установка и запуск
+   ```bash
+   git clone https://github.com/okolodk/Flutter_Lab7
+   cd Flutter_Lab7
+   flutter pub get
+   flutter run -d edge
+   flutter run
+    ```

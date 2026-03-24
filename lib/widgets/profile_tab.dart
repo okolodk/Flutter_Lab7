@@ -42,7 +42,7 @@ class ProfileTab extends StatelessWidget {
                   ),
                   SizedBox(height: 4),
                   Text(
-                    'Группа: ИСП-234',
+                    'Группа: ИСП-232',
                     style: TextStyle(
                       fontSize: 16,
                       color: Colors.deepPurple,
@@ -66,7 +66,7 @@ class ProfileTab extends StatelessWidget {
                 _infoRow(
                   Icons.email,
                   'Email',
-                  'student@vgi.volsu.ru',
+                  'grisha.zhivot@bk.ru',
                 ),
                 Divider(height: 1),
                 _infoRow(
